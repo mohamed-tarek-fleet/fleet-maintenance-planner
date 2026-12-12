@@ -1,0 +1,7 @@
+vehicle_id,name,oil_interval_km,in_service_since
+DEMO-01,Van A,10000,2025-01-05
+DEMO-02,Van B,10000,2025-02-11
+DEMO-03,Pickup C,,2025-03-01
+DEMO-04,Truck D,15000,2025-04-20
+DEMO-05,Van E,10000,2025-06-01
+DEMO-06,Car F,12000,2025-09-15
