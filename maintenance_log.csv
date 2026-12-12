@@ -1,0 +1,15 @@
+vehicle_id,date,service_type,odometer_km,cost,note
+DEMO-01,2026-01-12,oil_change,48200,520,workshop A
+DEMO-01,2026-02-20,tire_change,53100,1800,front pair
+DEMO-01,2026-03-04,oil_change,55900,540,workshop A
+DEMO-01,2026-04-02,tire_change,60400,900,rear pair
+DEMO-02,2026-01-20,oil_change,40000,510,workshop B
+DEMO-02,2026-03-18,tire_change,47000,1850,four tires
+DEMO-03,2026-02-05,oil_change,32000,480,workshop B
+DEMO-03,2026-03-10,tire_change,36500,900,front pair
+DEMO-04,2026-01-08,oil_change,88000,760,workshop C
+DEMO-04,2026-03-25,tire_change,96800,2400,six tires
+DEMO-04,2026-04-05,tire_change,104500,600,one tire
+DEMO-05,2026-02-14,oil_change,,530,odometer not written on the job card
+DEMO-05,2026-03-22,tire_change,71000,950,front pair
+DEMO-06,2026-03-30,tire_change,12500,700,four tires
